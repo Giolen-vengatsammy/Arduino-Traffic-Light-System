@@ -12,6 +12,10 @@ This project was completed as part of my personal robotics and embedded systems 
 
 [Watch the project demonstration video](https://youtube.com/shorts/7ZcCUKZbabM?feature=share)
 
+## Project Image
+
+![Setup](IMG_5203.JPG)
+
 ## Project Objectives
 
 - Implement an automated LED sequencing system.
